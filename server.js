@@ -28,7 +28,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use('/inventario', express.static(path.join(__dirname, 'frontend', 'dist')));
 
 // Rutas API
-app.use('/api/productos', productosRoutes); // la API original, sin cambios
+app.use('/api/productos', productosRoutes); // la API original, solo lectura
 app.use('/api/inventario', inventarioRoutes); // inventario en el formato de FarmaControl
 app.use('/api/recepciones', recepcionesRoutes); // actas, lotes y no conformidades
 app.use('/api/chat', chatRoutes); // asistente con IA (Google Gemini)
