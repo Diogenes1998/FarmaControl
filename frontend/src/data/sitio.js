@@ -20,7 +20,7 @@ export const NEGOCIO = {
   redes: [
     { red: 'Instagram', url: 'https://www.instagram.com/farmacontrol.ejemplo' }, // EJEMPLO
     { red: 'WhatsApp', url: 'https://wa.me/573000000000' }, // EJEMPLO
-    { red: 'GitHub', url: 'https://github.com/usuario-ejemplo/farmacontrol' }, // EJEMPLO
+    { red: 'GitHub', url: 'https://github.com/Diogenes1998/FarmaControl' },
   ],
 }
 
